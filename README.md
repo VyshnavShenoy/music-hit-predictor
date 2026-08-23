@@ -141,3 +141,4 @@ record or upload the audio file to get an actual score.
 - Tailwind CSS
 - lucide-react icons
 - Web Audio API (MediaRecorder, AnalyserNode, OfflineAudioContext)
+# music-hit-predictor
